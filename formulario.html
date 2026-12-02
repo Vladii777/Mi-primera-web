@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <title>MAN$ORY | Solicitud</title>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="./index.html" class="logo">
+            <img src="./IMG/mansorylogo.png" alt="MAN$ORY">
+        </a>
+
+        <div class="nav-links">
+            <a href="./index.html">Inicio</a>
+            <a href="./detalles-autos.html">Vehículos</a>
+        </div>
+    </nav>
+
+    <main class="form-page">
+
+        <div class="form-container">
+
+            <span class="subtitle">MAN$ORY EXCLUSIVE</span>
+            <h1>SOLICITUD DE <span>COMPRA.</span></h1>
+
+            <p>
+                Completá tus datos para solicitar información
+                sobre nuestros vehículos.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre"
+                    placeholder="Ingresá tu nombre" required>
+
+                <label for="fecha">Fecha de nacimiento</label>
+                <input type="date" id="fecha" name="fecha" required>
+
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email"
+                    placeholder="ejemplo@gmail.com" required>
+
+                <label for="vehiculo">Vehículo de interés</label>
+                <select id="vehiculo" name="vehiculo" required>
+                    <option value="">Seleccioná un vehículo</option>
+                    <option>Rolls-Royce Phantom</option>
+                    <option>Porsche 911 Turbo S</option>
+                    <option>MANSORY Venatus SE</option>
+                    <option>Mercedes-Benz Clase V</option>
+                    <option>Bentley Bentayga</option>
+                </select>
+
+                <button type="submit">ENVIAR SOLICITUD →</button>
+
+            </form>
+
+            <a href="./index.html" class="back-link">
+                ← VOLVER AL INICIO
+            </a>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <h2>MAN$ORY</h2>
+        <p>MAN$ORY © 2026 - Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
